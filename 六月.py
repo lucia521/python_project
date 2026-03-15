@@ -16,6 +16,25 @@ clean=s.strip().lower()
 result=[x for x in clean if x.isalpha()]
 print(''.join(result))
 
+even_squares=[x**2 for x in range(0,10) if x%2==0]
+print(even_squares)
+
+word_dict={word:len(word) for word in words}
+print(word_dict)
+
+numbers=[1,5,2,6,5,1,3]    #去重
+print(set(numbers))
+num=[x for x in numbers if numbers.count(x)==1]
+print(num)
+
+double_plus=list(map(lambda x:x*2+1,[1,2,3]))    #转换
+print(double_plus)
+
+positive_only=list(filter(lambda x:x>0,[-1,-6,1,2,3]))    #筛选
+print(positive_only)
+
+
+
 import csv
 def write_csv_dict():
     headers = ["name", "age", "city", "score"]
